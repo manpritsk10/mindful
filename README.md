@@ -2,7 +2,7 @@
 
 **By Manprit Kalsi**
 
-A searchable collection of 15 downloadable skills with 60 workflows, 12 interactive tools and a launch planner. Includes links to nine existing collections.
+A searchable collection of 15 new skills with 60 workflows, 12 interactive tools and a launch planner. The full bundle also includes the nine existing collections, for a total of 54 skills.
 
 ## Open the hub
 
@@ -42,7 +42,7 @@ Try `/mentor portfolio Review this project for a product design interview` with 
 
 Roast, Portfolio, Interview, Lens, DNA, Persona, Brief, Estimate, Pitch, Twin, Coach and Radar are interactive first versions. Local rules, calculations and templates work without an API key. Compatible browsers with an available on-device language model can run optional reviews. Studio works through research, positioning, experience, budget and quality checks. Review all generated recommendations before sharing.
 
-Browser-origin restrictions can block URL checks. Paste HTML instead. Lens samples image colours. Twin combines a portrait and microphone recording. Radar compares snapshots manually. Keep private inputs out of commits and only use assets you have permission to use.
+Browser-origin restrictions can block URL checks. Paste HTML instead. Lens samples image colours. Twin records a still portrait with narration or a live camera take. Radar compares text snapshots and can recheck accessible URLs while the tab remains open. Pitch exports an HTML slide deck. Keep private inputs out of commits and only use assets you have permission to use.
 
 ## Explore the original collections
 
